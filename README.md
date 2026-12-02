@@ -1,3 +1,5 @@
+Rövid leírás megtalálható a ReadMe-ben, felhasználói dokumentáció a részletesebb használathoz megtalálható.
+
 Elindítás
 Wokwi linkre kattintás, https://wokwi.com/projects/482111566809163777
 majd,
